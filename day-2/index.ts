@@ -3,8 +3,8 @@ import { importFiledata, type FileObject } from "../helpers/utils.ts";
 const fileParser = (str: string): string[] => str.split("")
 
 const data = "roygbv";
-// const program: string[] = importFiledata("./day-2/data.example", fileParser);
-const program: string[] = importFiledata("./day-2/data", fileParser);
+const program: string[] = importFiledata("./day-2/data.example", fileParser);
+// const program: string[] = importFiledata("./day-2/data", fileParser);
 
 // ------------- Part 1 -------------- 
 
