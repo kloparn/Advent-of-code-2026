@@ -5,8 +5,8 @@ const dataParse = (str: string): FileObject => {
     return s;
 };
 
-// const data = importFiledata("./day-1/data.example", dataParse);
-const data = importFiledata("./day-1/data", dataParse);
+const data = importFiledata("./day-1/data.example", dataParse);
+// const data = importFiledata("./day-1/data", dataParse);
 
 // ----------- Part 1 ----------------
 const countHash: { [key: string]: number} = {};
