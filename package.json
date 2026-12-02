@@ -1,0 +1,25 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pure website javascript - Uses the debug console to make it more usable and supported everywhere if possible.",
+  "scripts": {
+    "start": "node",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kloparn/Advent-of-code-2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kloparn/Advent-of-code-2026/issues"
+  },
+  "homepage": "https://github.com/kloparn/Advent-of-code-2026#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
