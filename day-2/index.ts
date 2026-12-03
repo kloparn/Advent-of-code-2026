@@ -24,7 +24,7 @@ outer: while (lookingFor !== undefined) {
     }
 }
 
-console.log(`Part 1: Total traveled spaces ${position - start}`);
+console.log("Part 1: ", position - start);
 
 // -------------- Part 2 ----------------
 position = [...data].findIndex((c) => c === "r");
@@ -63,4 +63,4 @@ outer: while (lookingFor !== undefined) {
     }
 }
 
-console.log(`Part 2: Total traveled spaces ${position - start}`);
+console.log("Part 2: ", position - start);

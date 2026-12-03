@@ -18,11 +18,11 @@ for (const id of data as number[]) {
 let sortedSizes = Object.entries(countHash).sort(([aa, ab], [ba, bb]) => bb - ab).map((it) => Number(it[0]));
 let [first, second, third]: number[] = sortedSizes;
 
-console.log("Part 1:", { first, second, third, multipliedId: first * second * third });
+console.log("Part 1:", first * second * third);
 
 // ------------- Part 2 --------------
 
 sortedSizes = Object.entries(countHash).sort(([aa, ab], [ba, bb]) => ab - bb).map((it) => Number(it[0]));
 [first, second, third] = sortedSizes;
 
-console.log("Part 2:", { first, second, third, multipliedId: first * second * third });
+console.log("Part 2:", first * second * third);
