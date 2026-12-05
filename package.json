@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Pure website javascript - Uses the debug console to make it more usable and supported everywhere if possible.",
   "scripts": {
-    "start": "node",
+    "start": "node --max-old-space-size=16384",
     "run:all": "bash ./run-all.sh",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
