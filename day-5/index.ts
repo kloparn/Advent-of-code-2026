@@ -4,8 +4,8 @@ const dataParse = (str: string): string[] => {
     return str.split(" ").map((str) => str.replace(/[\[\]]/g, ""))
 }
 
-// const data: string[] = importFiledata("./day-5/data.example", dataParse);
-const data: string[] = importFiledata("./day-5/data", dataParse);
+const data: string[] = importFiledata("./day-5/data.example", dataParse);
+// const data: string[] = importFiledata("./day-5/data", dataParse);
 
 const parseButtonPress = (num: number, action: string): number => {
     if (action.length === 1) {

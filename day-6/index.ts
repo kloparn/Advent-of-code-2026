@@ -40,8 +40,8 @@ const parseRawDataToLights = (str: string): Lights => {
     return allLights;
 };
 
-// const lights: Lights = importFiledata("./day-6/data.example", parseRawDataToLights);
-const lights: Lights = importFiledata("./day-6/data", parseRawDataToLights);
+const lights: Lights = importFiledata("./day-6/data.example", parseRawDataToLights);
+// const lights: Lights = importFiledata("./day-6/data", parseRawDataToLights);
 
 // ------------- Part 1 ----------------
 
@@ -201,19 +201,19 @@ const buildGrid = (
     return coordinates;
 };
 
-// const exampleGrid = buildGrid(
-//     lights,
-//     [1, [11, 20]],
-//     [2, [10, 22]],
-//     [3, [12, 20]]
-// );
-// console.log("Part 2: ", exampleGrid.get(7));
-const grid = buildGrid(
+const exampleGrid = buildGrid(
     lights,
-    [1, [47, 30]],
-    [2, [29, 59]],
-    [3, [56, 35]]
+    [1, [11, 20]],
+    [2, [10, 22]],
+    [3, [12, 20]]
 );
+console.log("Part 2: ", exampleGrid.get(7));
+// const grid = buildGrid(
+//     lights,
+//     [1, [47, 30]],
+//     [2, [29, 59]],
+//     [3, [56, 35]]
+// );
 
-console.log("Part 2: ", grid.get(2026));
+// console.log("Part 2: ", grid.get(2026));
 
