@@ -56,8 +56,8 @@ const lavaFlowParser = (str: string): PointInstruction[] => {
     return instructions;
 }
 
-// const instructions: PointInstruction[] = importFiledata("./day-7/data.example", lavaFlowParser);
-const instructions: PointInstruction[] = importFiledata("./day-7/data", lavaFlowParser);
+const instructions: PointInstruction[] = importFiledata("./day-7/data.example", lavaFlowParser);
+// const instructions: PointInstruction[] = importFiledata("./day-7/data", lavaFlowParser);
 
 const findPoints = (instructions: PointInstruction[]): PointMap => {
     const names = new Set<string>();
