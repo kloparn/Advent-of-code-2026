@@ -1,4 +1,4 @@
-import { importFiledata, type FileObject } from "../helpers/utils.ts";
+import { importFiledata } from "../helpers/utils.ts";
 
 const fileParser = (str: string): string[] => str.split("")
 

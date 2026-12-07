@@ -1,6 +1,6 @@
-import { importFiledata, getPermutations, type FileObject, numToOctal} from "../helpers/utils.ts"
+import { importFiledata, numToOctal} from "../helpers/utils.ts"
 
-const dataParse = (str: string): FileObject => {
+const dataParse = (str: string): string[] => {
     return str.split(" ").map((str) => str.replace(/[\[\]]/g, ""))
 }
 

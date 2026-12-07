@@ -1,6 +1,6 @@
-import { importFiledata, type FileObject } from "../helpers/utils.ts";
+import { importFiledata } from "../helpers/utils.ts";
 
-const dataParse = (str: string): FileObject => {
+const dataParse = (str: string): number[] => {
     const s = str.split(/\n/).map(Number);
     return s;
 };
