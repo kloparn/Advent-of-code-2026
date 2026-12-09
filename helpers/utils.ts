@@ -28,7 +28,7 @@ export const getPermutations = <T>(items: T[],{ minLength, maxLength, allowRepea
 
         for (let i = 0; i < source.length; i++) {
             if (!allowRepeat && used[i]) continue;
-            
+
             if (uniqueSequences &&i > 0 &&source[i] === source[i - 1] &&!used[i - 1]) {
                 continue;
             }
