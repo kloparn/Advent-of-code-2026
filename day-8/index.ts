@@ -1,4 +1,4 @@
-import { gcd, importFiledata, lcm } from "../helpers/utils.ts"
+import { importFiledata } from "../helpers/utils.ts"
 
 type PasswordSetup = {
     seed: string,
@@ -21,14 +21,14 @@ const passwordParser = (str: string): PasswordSetup => {
 let { seed, start, length } : PasswordSetup = importFiledata("./day-8/data.example", passwordParser);
 // let { seed, start, length } : PasswordSetup = importFiledata("./day-8/data", passwordParser);
 
-// --------- Part 1 -------- 
+// --------- Part 1 --------
 let password = "";
 
 let generatedPassword = seed;
 
 for (let i = 0, j = 1;; i++, j++) {
     const generatedBit = generatedPassword.substring(i, i + j);
-    
+
     // We have to reverse the generated part and add it to the string.
 
     const reversedBit = generatedBit.split("").reverse().join("");

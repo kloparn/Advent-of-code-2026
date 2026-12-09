@@ -60,3 +60,7 @@ export const numToOctal = (num: number): number => {
 
     return Number(result.join(""))
 }
+
+export const prettyPrint = <T>(data: T): void => {
+    console.log(JSON.stringify(data, null, 2))
+}
